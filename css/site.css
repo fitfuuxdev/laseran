@@ -993,3 +993,112 @@ textarea.input{min-height:86px;resize:vertical}
 .js .mood-card[data-reveal].is-in,.js .route-card[data-reveal].is-in{opacity:1;transform:none;will-change:auto}
 .mood-card[data-reveal].is-in:hover{transform:translateY(-5px);transition-delay:0s,0s,0s,0s,0s}
 .route-card[data-reveal].is-in:hover{transform:translateY(-4px);transition-delay:0s,0s,0s,0s,0s}
+
+/* skin: laseran */
+/* LASERAN — «Точность и технологии»: сетка, линейки, квадратные формы, тёмные ленты */
+body.site-laseran{--radius:8px;--accent-deep:#8C3350;--line-strong:#DCC3BC}
+
+/* шапка */
+body.site-laseran .site-header.is-scrolled{background:rgba(251,242,241,.93);box-shadow:0 1px 0 var(--line-strong)}
+body.site-laseran .nav a{border-radius:0}
+body.site-laseran .nav a::after{left:15px;right:15px;bottom:4px;width:auto;height:1px;border-radius:0;background:var(--accent-deep);transform:scaleX(0);transform-origin:left}
+body.site-laseran .nav a:hover{background:none;color:var(--accent-deep)}
+body.site-laseran .nav a:hover::after{transform:scaleX(1)}
+body.site-laseran .btn{border-radius:4px}
+body.site-laseran .btn-ico{border-radius:4px}
+
+/* герой: строгие прямоугольные фото в пунктирной рамке */
+body.site-laseran .hero--split .hv-main,
+body.site-laseran .hero--split .hv-sm-1{border-radius:8px}
+body.site-laseran .hero--split .hv-sm-2{border-radius:50%}
+body.site-laseran .hero--split .hero-visual::before{border-radius:12px;border-style:solid;opacity:.7}
+body.site-laseran .hero--split .hv-main{box-shadow:0 34px 70px -46px rgba(47,27,33,.55)}
+
+/* нумерация секций */
+body.site-laseran main#main{counter-reset:sec}
+body.site-laseran .section{counter-increment:sec}
+body.site-laseran .section .eyebrow::after{content:"/ " counter(sec,decimal-leading-zero);opacity:.6;margin-left:2px;letter-spacing:.12em}
+body.site-laseran .eyebrow{letter-spacing:.22em;color:var(--accent-deep)}
+body.site-laseran .section-title{font-weight:600;letter-spacing:-.03em}
+body.site-laseran .section-title em{color:var(--accent-deep)}
+
+/* фон секции «О студии» — миллиметровая сетка */
+body.site-laseran #about::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.5;-webkit-mask-image:radial-gradient(70% 80% at 50% 50%,#000 20%,transparent 100%);mask-image:radial-gradient(70% 80% at 50% 50%,#000 20%,transparent 100%)}
+body.site-laseran #about .container{position:relative;z-index:1}
+
+/* бегущая строка — тёмная техническая лента */
+body.site-laseran .marquee{background:var(--deep);padding:22px 0;border-top:1px solid rgba(251,244,242,.16);border-bottom:1px solid rgba(251,244,242,.16)}
+body.site-laseran .mq-t{font-family:var(--font-body);font-weight:500;font-size:clamp(1.5rem,3.1vw,2.7rem);line-height:1.1;letter-spacing:.02em;text-transform:uppercase;color:#FBF1EF}
+body.site-laseran .mq-t--it{color:#F4C1CA;font-style:normal;font-weight:700}
+body.site-laseran .mq-t--out{color:transparent;-webkit-text-stroke:1px rgba(251,241,239,.62)}
+body.site-laseran .mq-chip{width:clamp(44px,4.8vw,68px);aspect-ratio:1;border-radius:8px;border:2px solid rgba(251,241,239,.65);box-shadow:none}
+body.site-laseran .mq-star{color:#F4C1CA;width:clamp(16px,1.8vw,24px)}
+body.site-laseran .mq-row{--mq-fade:none}
+
+/* услуги — строгая таблица-прайс */
+body.site-laseran .services{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+body.site-laseran .services-top{margin-bottom:20px}
+body.site-laseran .tab{padding:10px 16px;border-radius:4px;border:1px solid var(--line-strong);background:transparent;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+body.site-laseran .tab:hover{border-color:var(--accent-deep);color:var(--accent-deep);transform:none}
+body.site-laseran .tab.is-active{background:var(--deep);border-color:var(--deep);color:#FBF1EF}
+body.site-laseran .price-panel.is-active{display:block}
+body.site-laseran .price-grid{border-top:1.5px solid var(--ink)}
+body.site-laseran .price-row{padding:12px 2px;border-bottom:1px solid var(--line);transition:background .25s,color .25s}
+body.site-laseran .price-row:hover{padding-left:2px;color:var(--accent-deep);background:color-mix(in srgb,var(--blush) 55%,transparent)}
+body.site-laseran .pr-lead{border-bottom:0;position:static}
+body.site-laseran .pr-price{font-family:var(--font-body);font-weight:700;font-size:14.5px;letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:var(--accent-deep)}
+
+/* калькулятор — тёмная секция */
+body.site-laseran .calc-section{padding:clamp(58px,7vw,104px) 0;background:var(--deep);color:#FBEFEC}
+body.site-laseran .calc-section .section-title{color:#FBF1EF}
+body.site-laseran .calc-section .eyebrow{color:#F4C1CA}
+body.site-laseran .calc-section .section-lead{color:rgba(251,241,239,.68)}
+body.site-laseran .calc-item{border-radius:6px;background:rgba(251,241,239,.055);border:1px solid rgba(251,241,239,.15);color:#FBF1EF}
+body.site-laseran .calc-item:hover{border-color:#F4C1CA;transform:translateX(3px)}
+body.site-laseran .calc-item:has(input:checked){background:rgba(212,142,156,.18);border-color:#F4C1CA;color:#fff}
+body.site-laseran .ci-box{border-radius:4px;background:transparent;border-color:rgba(251,241,239,.4)}
+body.site-laseran .calc-item input:checked ~ .ci-box{background:#F4C1CA;border-color:#F4C1CA}
+body.site-laseran .calc-item input:checked ~ .ci-box svg{color:var(--deep)}
+body.site-laseran .ci-price{color:#F4C1CA;font-family:var(--font-body);font-weight:700;font-size:14.5px;font-variant-numeric:tabular-nums}
+body.site-laseran .calc-card{background:#3B222C;border:1px solid rgba(251,241,239,.16);border-radius:8px;box-shadow:0 44px 80px -46px rgba(0,0,0,.9)}
+
+/* галерея — кадры с подписями всегда */
+body.site-laseran .gal-item{border-radius:6px}
+body.site-laseran .gal-item::after{opacity:.82;background:linear-gradient(180deg,transparent 56%,rgba(47,27,33,.72))}
+body.site-laseran .gal-item:hover::after{opacity:1}
+body.site-laseran .gal-cap{opacity:1;transform:none;left:14px;right:12px;bottom:12px;font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+body.site-laseran .gal-cap i{width:28px;height:28px;border-radius:4px}
+
+/* отзывы */
+body.site-laseran .reviews-section{background:transparent}
+body.site-laseran .review{border-radius:8px;border:1px solid var(--line-strong);background:var(--surface);box-shadow:none}
+body.site-laseran .review:hover{transform:translateY(-3px);box-shadow:0 26px 46px -38px rgba(47,27,33,.45)}
+body.site-laseran .review p{font-size:15px;line-height:1.62}
+body.site-laseran .rail-btn{border-radius:6px}
+body.site-laseran .rail-dot{border-radius:2px}
+
+/* FAQ */
+body.site-laseran .acc{counter-reset:q;border-top:1.5px solid var(--ink)}
+body.site-laseran .acc-item{counter-increment:q;border-bottom:1px solid var(--line-strong)}
+body.site-laseran .acc-q{justify-content:flex-start;gap:14px;font-family:var(--font-body);font-weight:600;font-size:clamp(1.02rem,1.35vw,1.2rem);letter-spacing:-.005em}
+body.site-laseran .acc-q::before{content:counter(q,decimal-leading-zero);flex:none;margin-top:2px;font-family:var(--font-body);font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent-deep)}
+body.site-laseran .acc-q:hover{padding-left:2px}
+body.site-laseran .acc-ico{margin-left:auto;border-radius:6px}
+body.site-laseran .faq-aside-note{border-radius:4px;background:var(--surface);border:1px solid var(--line-strong);border-left:2px solid var(--accent-deep)}
+
+/* запись */
+body.site-laseran .form-card{border-radius:10px;background:var(--surface);border:1px solid var(--line-strong);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+body.site-laseran .input{border-radius:6px;background:#fff;border-color:var(--line-strong)}
+body.site-laseran .input:focus{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent)}
+body.site-laseran .chip{border-radius:4px}
+body.site-laseran .c-row{border-bottom:1px solid var(--line)}
+
+/* подвал */
+body.site-laseran .site-footer{border-radius:0;background:#2B171F}
+body.site-laseran .foot-mark{font-family:var(--font-body);font-weight:800;letter-spacing:-.05em;text-transform:uppercase;-webkit-text-stroke:1px rgba(246,228,225,.22)}
+body.site-laseran .foot-soc a{border-radius:6px}
+
+@media (max-width:640px){
+  body.site-laseran .price-panel.is-active{border:0;padding:0}
+  body.site-laseran .marquee{padding:16px 0}
+}
